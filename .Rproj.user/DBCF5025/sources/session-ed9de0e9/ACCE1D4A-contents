@@ -1,6 +1,0 @@
-file_path <- "/Users/HP/OneDrive/Desktop/microarray/E-GEOD-19826"
-
-
-data <- file.path(file_path, "E-GEOD-19826.sdrf.txt")
-SDRF <- read.delim(data)
-
